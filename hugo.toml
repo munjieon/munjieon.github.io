@@ -57,6 +57,8 @@ summaryLength = 80
       unsafe = false
     [markup.goldmark.extensions]
       typographer = false
+      # 범위 표시 물결표(1876~1945)가 취소선으로 바뀌지 않게 끈다(2026-12-15 편집장 요청).
+      strikethrough = false
     [markup.goldmark.parser.attribute]
       block = true
       title = true
